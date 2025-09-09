@@ -38,10 +38,16 @@
       li {
         flex-shrink: 0;
       }
-    }
 
-    img {
-      height: 100px;
+      img {
+        height: 100px;
+        filter: grayscale(100%);
+        transition: filter 0.2s ease-in-out;
+
+        &:hover {
+          filter: grayscale(0);
+        }
+      }
     }
 
     @keyframes marquee {
