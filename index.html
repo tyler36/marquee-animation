@@ -30,11 +30,14 @@
       gap: 6rem;
       min-width: max-content;
 
+      animation: marquee 20s linear infinite;
+      &:hover {
+        animation-play-state: paused;
+      }
+
       li {
         flex-shrink: 0;
       }
-
-      animation: marquee 20s linear infinite;
     }
 
     img {
