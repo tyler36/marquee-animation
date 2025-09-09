@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+  <script src="//unpkg.com/alpinejs" defer></script>
+  <style>
+    body {
+      padding: 0 2rem;
+    }
+
+    .marquee-container {
+      max-width: 800px;
+      margin: 4rem auto;
+      overflow: clip;
+    }
+
+    .marquee {
+      display: flex;
+      gap: 6rem;
+      min-width: max-content;
+
+      li {
+        flex-shrink: 0;
+      }
+
+      animation: marquee 5s linear infinite;
+    }
+
+    img {
+      height: 100px;
+    }
+
+    @keyframes marquee {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(calc(-50% - 6rem/2));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="marquee-container">
+    <ul class="marquee">
+      <li><img src="/logos/logoipsum-351.png" alt=""></li>
+      <li><img src="/logos/logoipsum-352.png" alt=""></li>
+      <!-- <li><img src="/logos/logoipsum-366.png" alt=""></li> -->
+      <li><img src="/logos/logoipsum-377.png" alt=""></li>
+      <li><img src="/logos/logoipsum-378.png" alt=""></li>
+      <li><img src="/logos/logoipsum-385.png" alt=""></li>
+      <li><img src="/logos/logoipsum-391.png" alt=""></li>
+      <li><img src="/logos/logoipsum-402.png" alt=""></li>
+      <li><img src="/logos/logoipsum-404.png" alt=""></li>
+
+      <!-- Duplicates -->
+      <li aria-hidden="true"><img src="/logos/logoipsum-351.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-352.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-366.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-377.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-378.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-385.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-391.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-402.png" alt=""></li>
+      <li aria-hidden="true"><img src="/logos/logoipsum-404.png" alt=""></li>
+    </ul>
+  </div>
+</body>
+</html>
